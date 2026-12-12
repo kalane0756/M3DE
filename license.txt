@@ -1,0 +1,35 @@
+M3DE PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Mk59
+
+Mango's 3D Engine (M3DE), including its original source code, branding, user
+interface, documentation, and original assets (collectively, the "M3DE
+Materials"), is proprietary intellectual property owned by Mk59.
+
+All rights are reserved. No general license or other right to reuse the
+M3DE Materials is granted by the publication, display, or availability of
+this repository. Except as permitted by applicable law or with prior written
+permission from the copyright holder, you may not reproduce, redistribute,
+modify, sublicense, sell, commercially exploit, or create derivative works
+from the M3DE Materials.
+
+This notice applies to distributions made under this notice. It does not
+purport to revoke or retroactively alter permissions already granted under
+an earlier license for copies previously obtained. Earlier public versions
+that were distributed with an MIT License remain subject to the MIT License
+terms applicable to those copies.
+
+This notice does not claim ownership of:
+
+- Third-party software, libraries, services, or assets, which remain subject
+to their respective owners' terms and licenses.
+- Original projects and assets created or uploaded by M3DE users. Those remain
+the property of their respective creators and are governed by the terms or
+licenses selected by those creators.
+
+The acknowledgement of Google Gemini as an AI-assisted development tool does
+not make Google or Gemini a co-owner, copyright holder, or independent author
+of M3DE.
+
+THE M3DE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
